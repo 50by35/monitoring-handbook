@@ -73,11 +73,11 @@ so Quarto can find it.
 Open **Git Bash** (installed with Git) or the **Positron Terminal** and run:
 
 ```bash
-git clone https://github.com/GPID-WB/50by35.git
+git clone https://github.com/50by35/monitoring-handbook.git
 ```
 
-Then open the `50by35` folder in Positron: **File → Open Folder…** and select the
-`50by35` folder. Positron will detect it as an R project automatically.
+Then open the `monitoring-handbook` folder in Positron: **File → Open Folder…** and select the
+`monitoring-handbook` folder. Positron will detect it as an R project automatically.
 
 ---
 

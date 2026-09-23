@@ -17,7 +17,7 @@ https://cran.r-project.org/bin/windows/base/.
 ## Opening the Project
 
 After cloning the repository, open RStudio and go to **File → Open Project**, then
-select the `50by35` folder. If a `.Rproj` file exists in the folder, you can also
+select the `monitoring-handbook` folder. If a `.Rproj` file exists in the folder, you can also
 double-click it directly.
 
 ---

@@ -8,7 +8,7 @@ book:
   date: today
   author:
     - name: "World Bank / UNHCR Joint Team"
-  repo-url: https://github.com/GPID-WB/50by35
+  repo-url: https://github.com/50by35/monitoring-handbook
   repo-actions: [edit, issue]
   chapters:
     - index.qmd

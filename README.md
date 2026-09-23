@@ -7,7 +7,7 @@ crises are self-reliant by 2035.
 ## Live Book
 
 The rendered book is available at:  
-**https://GPID-WB.github.io/50by35/**
+**https://50by35.github.io/monitoring-handbook/**
 
 ## Repository Structure
 
@@ -39,8 +39,8 @@ preview chapters.
 
 ```bash
 # Clone the repo
-git clone https://github.com/GPID-WB/50by35.git
-cd 50by35
+git clone https://github.com/50by35/monitoring-handbook.git
+cd monitoring-handbook
 
 # Install R packages
 Rscript -e "renv::restore()"
