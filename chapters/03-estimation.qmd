@@ -1,0 +1,31 @@
+# Tiered estimation framework {#sec-tiers}
+
+This chapter introduces a tiered approach to data selection that prioritizes quality and directness of measurement. The tiers are applied in sequence, with higher tiers representing more direct evidence.
+
+[Visual showing the three tiers]
+
+## Refugee samples with consumption modules
+
+- Actual survey data collected directly from refugee populations
+- Types of surveys (household surveys, specialized refugee surveys, etc.)
+- List of countries where such surveys underpin the estimates
+
+## Survey-to-survey imputation
+
+- Introduction to survey-to-survey imputation
+- Challenges when applied to the refugee context
+- Validation exercises
+- List of countries where this approach underpins the estimates, with a summary of the models
+
+## Cross-country spatial imputation
+
+When refugee-specific data are unavailable, data on the non-refugee population are used as a proxy. The following adjustments are applied:
+
+- **Relative consumption levels:** uses the observed relationship between refugee and non-refugee consumption in countries with primary data, reflecting that refugees tend to be poorer, while factoring in other information such as share in camps and economic inclusion policies
+- **Humanitarian assistance:** uses the relationship between consumption and self-reliance in countries with primary data, while factoring in other information such as share in camps and economic inclusion policies
+- In both cases, country-specific adjustments reflect particular country contexts
+
+## Nowcasting to a baseline year
+
+- Methodology for nowcasting older survey data to the current reference year, needed for the three tiers above
+- Assumptions and limitations
