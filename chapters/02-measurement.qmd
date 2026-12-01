@@ -1,0 +1,41 @@
+# Measuring self-reliance {#sec-measuring}
+
+## Conceptual background
+
+[Drawing on Hans' and Karishma's paper]
+
+- Overview of different ways to measure refugee self-reliance
+- Why monetary-based self-reliance is the appropriate metric for the global target
+- The value of other approaches for different purposes, and how they may complement the monetary-based measure
+
+## Measuring consumption among refugees
+
+Measuring monetary-based self-reliance requires three components: (i) a consumption aggregate for refugees, (ii) monetization of the humanitarian assistance they receive, and (iii) a national poverty line. This chapter explains how each component is measured.
+
+[Drawing on Felix's draft paper, deliverable 1a, Paolo/Utz paper]
+
+- Construction of consumption aggregates in general (drawing on Mancini and Vecchi)
+- Challenges in measuring consumption in refugee contexts:
+    - Population movement within and across countries
+    - Sampling frame issues
+    - Price differences relative to non-refugee populations
+    - Valuing in-kind assistance and the value of camp housing
+
+## Measuring humanitarian assistance
+
+[Summary of deliverable 1a]
+
+- Types of humanitarian assistance: in-kind food assistance, cash transfers and vouchers, housing support, free public services
+- Complexities arising from:
+    - Support provided by multiple organizations or governments
+    - Variations in support across refugee groups
+    - Limited primary data on the types of support received
+    - Household survey data that record gifted consumption but not its source
+    - Refugees selling or trading rations
+
+## National poverty lines
+
+- Construction of national poverty lines in general
+- Challenges when applying national poverty lines to refugee populations
+- Missing poverty lines: the societal poverty line is used whenever national poverty lines are missing or not easily applicable
+- Consideration of anchoring the national poverty line in 2026

@@ -1,0 +1,23 @@
+# The 50 by 35 vision {#sec-vision}
+
+## Purpose
+
+- Purpose of the vision and what it aims to accomplish
+- Formal statement of the target and baseline year
+- How the target is expected to be achieved across two pillars: (1) self-reliance, (2) durable solutions
+- This handbook covers how to measure the self-reliance component; a few lines on how self-reliance estimates will be aggregated with the durable solutions measurement to inform progress on the overall target
+
+## Target definition
+
+- Definition of aid-dependency (and its relation to self-reliance): consumption minus humanitarian assistance below the national poverty line
+- Geographic scope: low- and middle-income countries as of December 2026
+- [Visual of global scope]
+- Forcibly displaced categories considered: refugees, asylum-seekers and others in need of international protection (e.g., Venezuelans)
+- Protracted displacement situations, defined as five or more consecutive years
+- Comparison groups: hosts around refugees, or the national population
+
+## Summary of WB-UNHCR-JDC collaboration
+
+- Overview of the collaboration, including respective mandates and comparative advantages
+- How implementation is monitored: two pillars; regional UNHCR consultations; external consultations; formal reviews; reporting
+- Potential priorities beyond 2027 (pipeline)

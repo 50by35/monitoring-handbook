@@ -1,0 +1,12 @@
+# Non-technical overview {.unnumbered}
+
+This section provides a brief, accessible summary of each of the four chapters that make up this handbook.
+
+::: {.callout-note}
+More details on each chapter will follow. It may not make sense to propose edits to this overview at this stage. Changes to the content of chapters, or additions or removals of chapters, will be reflected here accordingly.
+:::
+
+- **The 50 by 35 vision:** Purpose, definition, and target population.
+- **Measuring self-reliance:** Consumption minus humanitarian assistance above the national poverty line.
+- **Tiered estimation framework:** Hierarchy of methodological approaches, including refugee samples with consumption modules, survey-to-survey imputation, and adjustments to consumption aggregates for non-refugee samples.
+- **Governance and quality control:** Roles and responsibilities, reporting, quality control, data access, and transparency.

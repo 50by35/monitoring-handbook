@@ -3,29 +3,23 @@ project:
   output-dir: docs   # GitHub Pages serves from /docs on main branch
 
 book:
-  title: "UNHCR 50by35 Monitoring Framework"
-  subtitle: "Methodology, Baseline, and Monitoring Indicators for Refugee Self-Reliance"
-  date: today
-  author:
-    - name: "World Bank / UNHCR Joint Team"
+  title: "Measuring and Monitoring Self-Reliance for 50 by 35"
+  date: "2027-06"
   repo-url: https://github.com/50by35/monitoring-handbook
   repo-actions: [edit, issue]
   chapters:
     - index.qmd
-    - part: "Framework"
-      chapters:
-        - chapters/01-introduction.qmd
-        - chapters/02-definitions.qmd
-        - chapters/03-methodology.qmd
-    - part: "Data & Baseline"
-      chapters:
-        - chapters/04-data-sources.qmd
-        - chapters/05-baseline.qmd
-    - part: "Monitoring"
-      chapters:
-        - chapters/06-monitoring-indicators.qmd
+    - overview.qmd
+    - chapters/01-vision.qmd
+    - chapters/02-measurement.qmd
+    - chapters/03-estimation.qmd
+    - chapters/04-governance.qmd
+    - references.qmd
 
 bibliography: references.bib
+
+language:
+  title-block-published: "Version"
 
 format:
   html:

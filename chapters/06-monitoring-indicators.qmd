@@ -1,9 +1,0 @@
----
-title: "Monitoring Indicators"
-author: "World Bank / UNHCR Joint Team"
-date: today
----
-
-## Section Heading
-
-Narrative text here.

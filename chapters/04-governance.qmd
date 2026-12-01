@@ -1,0 +1,30 @@
+# Governance and quality control {#sec-governance}
+
+## Roles and responsibilities
+
+- Overview of the roles of each institution
+- Country-level review involving relevant World Bank poverty economists, UNHCR country and regional teams, and national statistical offices
+
+| Entity | Role |
+|---|---|
+| World Bank | Lead role in self-reliance measurement and data management; data collection through nationally representative household surveys |
+| UNHCR | Reporting on the target; coordination with country offices; data collection from targeted refugee samples |
+| JDC | Technical advice on data collection and analytical work |
+| National Statistical Offices | Primary data collection |
+| Self-reliance measurement working group | Forum to brainstorm, discuss, and review |
+
+## Transparency and quality control
+
+- Process for survey data selection and creating new country-level estimates of self-reliance, including review and approval
+- Process for updating imputation methods
+- Process for reporting by data tier, with uncertainty communicated where meaningful
+- The GitHub repository where code is hosted, with guidance on how to navigate it
+- Protocols for external data access through the remote execution system, and for accessing aggregate figures through the online dashboard on the World Bank Poverty and Inequality Platform (PIP)
+
+## Reporting
+
+- Reporting timeline: annual update cycle anchored to World Refugee Day (mid-June), reported through various channels including UNHCR's Refugee Data Portal [also in Chapter 1]
+- Primary indicator: refugees achieving self-reliance as a share of the total protracted refugee population in a country [definition in Chapter 1]
+- Disaggregation by country and region
+- Disaggregation within countries by demographic characteristics, such as gender and in/out of camp
+- Reporting on coverage and data gaps in measuring self-reliance [also in Chapter 1], to motivate future statistical inclusion efforts
