@@ -78,6 +78,25 @@ jobs:
       - name: Render Quarto book
         run: quarto render
 
+      # 7b. Password-protect the rendered site (client-side encryption).
+      #     The password is stored in the repo secret STATICRYPT_PASSWORD.
+      #     search.json holds the full book text unencrypted, so it is removed.
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Encrypt HTML pages
+        env:
+          STATICRYPT_PASSWORD: ${{ secrets.STATICRYPT_PASSWORD }}
+        run: |
+          test -n "$STATICRYPT_PASSWORD" || { echo "STATICRYPT_PASSWORD secret is not set"; exit 1; }
+          rm -f docs/search.json
+          npx --yes staticrypt@3 docs -r -d docs --remember 30 \
+            --template-title "Password required" \
+            --template-instructions "Enter the password to view the handbook." \
+            -p "$STATICRYPT_PASSWORD"
+
       # 8. Upload rendered site as a Pages artifact
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
