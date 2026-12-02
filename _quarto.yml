@@ -6,6 +6,7 @@ book:
   title: "Measuring and Monitoring Self-Reliance for 50 by 35"
   date: "2027-06"
   date-format: "MMMM YYYY"
+  search: false
   chapters:
     - index.qmd
     - overview.qmd
