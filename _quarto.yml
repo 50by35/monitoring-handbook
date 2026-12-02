@@ -5,8 +5,7 @@ project:
 book:
   title: "Measuring and Monitoring Self-Reliance for 50 by 35"
   date: "2027-06"
-  repo-url: https://github.com/50by35/monitoring-handbook
-  repo-actions: [edit, issue]
+  date-format: "MMMM YYYY"
   chapters:
     - index.qmd
     - overview.qmd
@@ -18,6 +17,7 @@ book:
 
 bibliography: references.bib
 
+
 language:
   title-block-published: "Version"
 
@@ -28,7 +28,7 @@ format:
     toc-depth: 3
     number-sections: true
     code-fold: true
-    code-tools: true
+    include-after-body: link-titles.html
     include-in-header:
       - text: |
           <link rel="stylesheet"

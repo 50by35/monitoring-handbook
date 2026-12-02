@@ -1,0 +1,22 @@
+<script>
+// Moves each reference's trailing DOI/URL link onto its title.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("#refs .csl-entry").forEach(function (entry) {
+    var link = Array.from(entry.querySelectorAll("a")).find(function (a) {
+      return a.textContent.trim() === a.getAttribute("href");
+    });
+    if (!link) return;
+    // Articles and chapters have a quoted title; books and reports have an italic one.
+    var title = Array.from(entry.querySelectorAll("span")).find(function (s) {
+      return /^[“"]/.test(s.textContent);
+    }) || entry.querySelector("em");
+    if (!title) return;
+    var a = document.createElement("a");
+    a.href = link.getAttribute("href");
+    title.parentNode.insertBefore(a, title);
+    a.appendChild(title);
+    link.remove();
+    entry.innerHTML = entry.innerHTML.replace(/\s+\.\s*$/, "");
+  });
+});
+</script>
