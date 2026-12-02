@@ -90,6 +90,8 @@ jobs:
         env:
           STATICRYPT_PASSWORD: ${{ secrets.STATICRYPT_PASSWORD }}
         run: |
+          echo "Repository: $GITHUB_REPOSITORY | ref: $GITHUB_REF | environment: github-pages"
+          echo "Secret length: ${#STATICRYPT_PASSWORD}"
           test -n "$STATICRYPT_PASSWORD" || { echo "STATICRYPT_PASSWORD secret is not set"; exit 1; }
           rm -f docs/search.json
           npx --yes staticrypt@3 docs -r -d docs --remember 30 \
