@@ -1,5 +1,7 @@
 # Measuring self-reliance {#sec-measuring}
 
+Measuring monetary-based self-reliance requires three components: (i) a consumption aggregate for refugees, (ii) monetization of the humanitarian assistance they receive, and (iii) a national poverty line. This chapter explains how each component is measured.
+
 ## Conceptual background
 
 [Drawing on Hans' and Karishma's paper]
@@ -10,16 +12,15 @@
 
 ## Measuring consumption among refugees
 
-Measuring monetary-based self-reliance requires three components: (i) a consumption aggregate for refugees, (ii) monetization of the humanitarian assistance they receive, and (iii) a national poverty line. This chapter explains how each component is measured.
+Monetary poverty in developing countries is measured using household surveys, in which trained interviewers visit a sample of households representative of the national population, and ask detailed questions about their consumption and spending. The survey answers are summarized in an estimate of the value of the household's consumption over a given period. It is built from four elements: (1) food, including food the household produces itself, (2) non-food items and services such as clothing, transport, fuel and health care, (3) rent, and (4) the value of the services households get from durable goods such as appliances or vehicles over the year. [@mancini2022construction; @deaton2002guidelines]. The resulting figure is compared against a poverty line to decide whether a household is poor.
 
-[Drawing on Felix's draft paper, deliverable 1a, Paolo/Utz paper]
+Even in non-displacement settings, measuring consumption is demanding. Surveys must collect quantities and prices for hundreds of items. Answers also depend on the recall period, meaning how far back respondents are asked to remember: people can recall a purchase made yesterday more accurately than one made a month ago, but asking only about a very short period may miss occasional purchases, so the choice involves a trade-off. Much consumption does not pass through a market, such as food a household grows or gifts it receives, and has to be valued using assumptions. Durables and housing require estimating the value of the services they provide over time, rather than relying on a single purchase. Prices vary across regions and over time, so households' purchasing power cannot be compared without adjusting for them [@deaton2002guidelines; @mancini2022construction]. Despite these difficulties, consumption is widely used as a proxy for welfare. In standard consumer theory, households pick the bundle of goods they value most within their budget, so what they consume reveals how well off they are [@ravallion1998poverty; @deaton2002guidelines].
 
-- Construction of consumption aggregates in general (drawing on Mancini and Vecchi)
-- Challenges in measuring consumption in refugee contexts:
-    - Population movement within and across countries
-    - Sampling frame issues
-    - Price differences relative to non-refugee populations
-    - Valuing in-kind assistance and the value of camp housing
+Measuring consumption among refugees raises additional challenges. The first is that much of what refugees consume is often assigned rather than chosen. Refugees, particularly those in camps, often receive food, household items and shelter in kind, cannot always trade them, and may have little say over where they live. Measured consumption then reflects institutional allocation as much as household preferences, and it becomes less clear that households' consumption is reflective of their welfare. The fact that consumption leaves out many important dimensions of well-being is compounded in refugee contexts, where the absence of freedoms, agency, and safety may be the largest constraints to their welfare.
+
+The second challenge is valuing what refugees consume. If assistance is left out, consumption understates welfare. If it is counted at market value, consumption may overstate welfare whenever households would have chosen a different bundle, or value the goods less than their market price. Yet market prices are often poor guides. Goods and services provided by humanitarian agencies may be of different quality than local equivalents, may not be sold locally at all, or may be sold in markets that are thin or absent in and around camps, so there is no obvious price to apply. Housing raises the same problem. For households that rent, housing consumption is the rent they pay. For households that own their home or live in it for free, one instead estimate an imputed rental value reflecting what the household would have to pay to rent a similar dwelling. It is often challenging to find similar dwellings to those refugees experience in camps.  Public services such as health care and education are hard to price and are rarely recorded in standard questionnaires. Households may also sell or exchange part of what they receive, which surveys seldom capture [@mancini2022construction].
+
+These challenges do not apply equally in all refugee settings, their weight depends on the context. In the early phase of displacement, when markets are disrupted and households depend largely on standardized assistance, assignment and valuation problems are most acute and consumption says little about welfare. In protracted situations, markets develop, assistance often shifts toward cash and vouchers, and refugees obtain a growing share of their consumption through their own activities, so the problems diminish in severity [@jacobsen2005economic; @betts2019refugee]. For refugees living outside camps who rely on markets and earnings, they are smallest. 
 
 ## Measuring humanitarian assistance
 
