@@ -79,13 +79,13 @@ See @fig-trend for the trend and @tbl-summary for summary statistics.
 
 ## Citations
 
-Add citations using `[@key]` syntax, where `key` matches an entry in `references.bib`:
+Add citations using `[@key]` syntax, where `key` matches an entry in `assets/references.bib`:
 
 ```markdown
 Self-reliance is defined in the literature [@unhcr2019; @worldbank2021].
 ```
 
-To add a reference, open `references.bib` and add a BibTeX entry:
+To add a reference, open `assets/references.bib` and add a BibTeX entry:
 
 ```bibtex
 @report{unhcr2019,

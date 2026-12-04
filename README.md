@@ -13,7 +13,9 @@ The rendered book is available at:
 
 | Folder/File | Purpose |
 |---|---|
-| `chapters/` | Book chapters as `.qmd` files |
+| `chapters/` | All editable text: landing page, non-technical summary, chapters, references |
+| `index.qmd` | Required Quarto home-page stub; just includes `chapters/landingpage.qmd` (edit that file instead) |
+| `assets/` | Logos (`images/`), bibliography, and HTML snippets |
 | `R/` | Shared R utility functions |
 | `stata/` | Shared Stata do-files |
 | `data/raw/` | Raw data (not committed — see data access instructions) |

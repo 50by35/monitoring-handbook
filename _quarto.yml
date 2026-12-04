@@ -9,14 +9,14 @@ book:
   search: false
   chapters:
     - index.qmd
-    - overview.qmd
+    - chapters/nontechnicalsummary.qmd
     - chapters/01-vision.qmd
     - chapters/02-measurement.qmd
     - chapters/03-estimation.qmd
     - chapters/04-governance.qmd
-    - references.qmd
+    - chapters/references.qmd
 
-bibliography: references.bib
+bibliography: assets/references.bib
 
 
 language:
@@ -29,7 +29,7 @@ format:
     toc-depth: 3
     number-sections: true
     code-fold: true
-    include-after-body: link-titles.html
+    include-after-body: assets/link-titles.html
     include-in-header:
       - text: |
           <link rel="stylesheet"

@@ -1,0 +1,20 @@
+
+This document provides the monitoring handbook for the measurement of refugee self-reliance as part of UNHCR's 50 by 35 vision.
+
+This handbook is intentionally designed as a living document that will evolve throughout the 2026--2035 monitoring period. As new research is conducted, methodologies are refined, additional data become available, and implementation experience is accumulated, the handbook will be updated to reflect emerging best practices and lessons learned. All changes will be tracked via GitHub version control, ensuring transparency and continuity in the monitoring approach.
+
+## How to cite this document {.unnumbered}
+
+Suggested citation:
+
+JDC, UNHCR, and World Bank (2026). *Measuring and Monitoring Self-Reliance for 50 by 35*. Version 2027-06.
+
+::: {layout-ncol=3 layout-valign="center"}
+
+![](assets/images/logo_JDC.JPG){fig-alt="JDC logo"}
+
+![](assets/images/logo_UNHCR.jpg){fig-alt="UNHCR logo"}
+
+![](assets/images/logo_WB.jpg){fig-alt="World Bank logo"}
+
+:::

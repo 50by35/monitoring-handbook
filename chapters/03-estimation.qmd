@@ -1,4 +1,4 @@
-# Tiered estimation framework {#sec-tiers}
+# Estimating self-reliance {#sec-tiers}
 
 This chapter introduces a tiered approach to data selection that prioritizes quality and directness of measurement. The tiers are applied in sequence, with higher tiers representing more direct evidence.
 
