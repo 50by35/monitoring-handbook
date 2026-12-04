@@ -8,6 +8,14 @@ This handbook is intentionally designed as a living document that will evolve th
 
 Suggested citation:
 
-World Bank, UNHCR, and JDC (2026). *Measuring and Monitoring Self-Reliance for 50 by 35*. Version 2027-06.
+JDC, UNHCR, and World Bank (2026). *Measuring and Monitoring Self-Reliance for 50 by 35*. Version 2027-06.
 
-[Logos: UNHCR, World Bank, JDC]
+::: {layout-ncol=3 layout-valign="center"}
+
+![](assets/images/logo_JDC.JPG){fig-alt="JDC logo"}
+
+![](assets/images/logo_UNHCR.jpg){fig-alt="UNHCR logo"}
+
+![](assets/images/logo_WB.jpg){fig-alt="World Bank logo"}
+
+:::
