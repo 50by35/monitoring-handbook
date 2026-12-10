@@ -3,7 +3,7 @@ project:
   output-dir: docs   # GitHub Pages serves from /docs on main branch
 
 book:
-  title: "Measuring and Monitoring Self-Reliance for 50 by 35"
+  title: "Measuring and Monitoring Self-Reliance for the 50 by 35 Vision"
   date: "2027-06"
   date-format: "MMMM YYYY"
   search: false

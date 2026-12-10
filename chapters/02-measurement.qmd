@@ -24,15 +24,27 @@ These challenges do not apply equally in all refugee settings, their weight depe
 
 ## Measuring humanitarian assistance
 
-[Summary of deliverable 1a]
+In order to turn the estimate of refugees' consumption into a quantity that can be used for measuring monetary self-reliance, the part of consumption stemming from humanitarian assistance needs to be removed. Ideally all humanitarian assistance is removed, but not assistance from national authorities, churches or NGOs that is also open to nationals. There are two ways to remove a component. The first identifies which consumption items come from aid and leaves them out when building the aggregate, which avoids having to value aid but requires a questionnaire that identifies aid items. The second builds the value of aid separately, from an assistance module or administrative data, and subtracts it from the aggregate. The two can be combined depending on the type of assistance and the data available.
 
-- Types of humanitarian assistance: in-kind food assistance, cash transfers and vouchers, housing support, free public services
-- Complexities arising from:
-    - Support provided by multiple organizations or governments
-    - Variations in support across refugee groups
-    - Limited primary data on the types of support received
-    - Household survey data that record gifted consumption but not its source
-    - Refugees selling or trading rations
+```{=html}
+<div style="display:flex; justify-content:space-between; align-items:flex-start; text-align:center; margin:1.5em 0; width:100%;">
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28h48c0 14-10 24-24 24S8 42 8 28z"/><path d="M20 58h24"/><path d="M24 8c-3 4 3 7 0 12M32 8c-3 4 3 7 0 12M40 8c-3 4 3 7 0 12"/></svg><div><strong>Food</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 52V14M6 38h52v14M58 38v-8a6 6 0 0 0-6-6H26v14"/><circle cx="16" cy="30" r="5"/></svg><div><strong>Non-food</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32L32 9l26 23"/><path d="M13 27v27h38V27"/><path d="M26 54V38h12v16"/></svg><div><strong>Housing</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="18" width="54" height="28" rx="3"/><circle cx="32" cy="32" r="7"/><circle cx="14" cy="32" r="1.5"/><circle cx="50" cy="32" r="1.5"/></svg><div><strong>Cash, credit, vouchers</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="42"/><path d="M32 20v16M24 28h16"/><path d="M26 54V45h12v9"/></svg><div><strong>Services</strong></div></div>
+</div>
+```
+
+Five types of assistance are particularly important to remove:
+
+- **Food.** In-kind food aid is often the most consequential component. If aid items are identified in the consumption module, they can be excluded directly, though this is typically complicated if households sell or barter part of their rations. Alternatively, the value of aid can be taken from an assistance module or administrative data and subtracted. When neither is available, consumption from "gift/other" sources can be compared between refugees and hosts, and the excess among refugees treated as aid.
+- **Non-food.** Durable items such as blankets, mattresses, stoves and kitchen sets are mostly distributed at the start of displacement rather than regularly, and are often not relevant for refugees in protracted situations. Non-durable items such as soap, hygiene kits, fuel and clothing are treated like in-kind food.
+- **Housing.** For camp residents, housing is often provided as assistance, and is typically captured as an imputed rental value, which can be excluded directly. Complications arise when housing comes from relatives or employers rather than aid, or when households have improved the housing provided, so that removal overstates the aid received.
+- **Cash, credit and vouchers.** Cash is subtracted using an assistance module, an income module or administrative data. Because part of a transfer may go to debt repayment, investment or savings, subtracting its full value can overstate the assistance embedded in consumption, so only the share consumed should be removed where this is known. Credit or vouchers redeemable at camp stores can be treated like cash.
+- **Services.** Free education, health care, water or energy are rarely valued in the consumption aggregate, in which case there is nothing to remove. Where an imputed value is included, only the benefit beyond what nationals receive should be removed. 
+
+Some items do not count as humanitarian assistance and should thus not be removed. *Assistance open to nationals as well as refugees*, such as social safety nets stays in, because nationals are measured against the same standard and removing it would penalize refugee inclusion in national systems. *Livelihood and productive assistance*, such as grants, seeds, tools, livestock and training, also stays in, since inputs and assets are not part of consumption and the resulting income reflects the household's own work. *Labor income from incentive work* for agencies and NGOs stays in, as it is pay for work done, though it may be vulnerable to funding cuts and can be reported as a supplementary indicator. *Remittances and other private transfers* also stay in, as they are not delivered by the aid system and nationals receive them as well.
 
 ## National poverty lines
 
