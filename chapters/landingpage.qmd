@@ -7,10 +7,7 @@ This is joint work between the World Bank (WB), UNHCR, and the Joint Data Center
 
 The estimates of refugee self-reliance are available on the World Bank's [Poverty and Inequality Platform](#) and on UNHCR's [[platform name]](#).
 
-## How to cite this document {.unnumbered}
-
-Suggested citation:
-
+Plese cite this document as: 
 JDC, UNHCR, and World Bank (2027). *Measuring and Monitoring Self-Reliance for the 50 by 35 Vision*. Version 2027-06.
 
 ::: {layout-ncol=3 layout-valign="center"}

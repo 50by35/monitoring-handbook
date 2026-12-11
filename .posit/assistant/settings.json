@@ -1,0 +1,24 @@
+{
+  "permission": {
+    "bash": {
+      "cat *": "allow",
+      "head *": "allow",
+      "cd *": "allow",
+      "cp *": "allow",
+      "unzip *": "allow",
+      "python *": "allow",
+      "sed *": "allow",
+      "cut *": "allow",
+      "grep *": "allow",
+      "Rscript *": "allow",
+      "tail *": "allow",
+      "which *": "allow",
+      "quarto render *": "allow",
+      "find *": "allow",
+      "git -C \"/c/Users/WB514665/OneDrive - WBG/50x35/deliverables/3b_methodological_handbook/monitoring-handbook\" status *": "allow"
+    },
+    "executeCode": {
+      "*": "allow"
+    }
+  }
+}
