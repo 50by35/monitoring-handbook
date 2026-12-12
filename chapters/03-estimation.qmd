@@ -4,6 +4,15 @@ This chapter introduces a tiered approach to data selection that prioritizes qua
 
 [Visual showing the three tiers]
 
+```{=html}
+<style>
+.cell-output-display table, table.table { border-collapse: collapse; }
+table thead tr th { background: #1F4E79; color: #fff; border-bottom: none; }
+table tbody tr:nth-child(even) td { background: #EAF2FA; }
+table tbody tr td { border-top: 1px solid #9DC3E6; }
+</style>
+```
+
 ## Refugee samples with consumption modules
 
 The first tier uses survey data in which a representative sample of refugees themselves were interviewed and their consumption was recorded. Two types of surveys serve this purpose.
@@ -53,12 +62,88 @@ kable(surveys)
 
 ## Survey-to-survey imputation
 
-- Introduction to survey-to-survey imputation
-- Challenges when applied to the refugee context
-- Validation exercises
-- List of countries where this approach underpins the estimates, with a summary of the models
+In some countries that host large refugee populations, no survey with refugee consumption exists. Where a survey of refugees without a consumption module can be paired with a national survey that records consumption, survey-to-survey imputation is explored as a way to estimate refugee consumption, and hence self-reliance. This is done for a small number of countries, including the three largest refugee-hosting countries without microdata on refugee consumption: Türkiye, Iran and Pakistan.
 
-## Cross-country spatial imputation
+**What is survey-to-survey imputation?** Survey-to-survey imputation predicts consumption in a *target* survey that collects only a limited set of household characteristics, using a model estimated in a *donor* survey that collects both consumption and the same characteristics [@elbers2003micro; @christiaensen2012small; @dang2019data]. First, the characteristics available in both surveys (for example household size, the age, sex and education of the head, dwelling materials, access to services and asset ownership) are harmonized so that they are defined identically. Second, a model of consumption is estimated on the donor survey. Third, the model is applied to the characteristics of target households to predict their consumption (@fig-s2s). The main assumption is that the relationship between household characteristics and consumption is the same in the donor and target populations, so that a donor household and a target household with the same characteristics are expected to consume the same. In practice the whole distribution is simulated, including a random error term, rather than only the conditional mean. Validation studies suggest the method can perform well when this assumption holds [@dang2026using].
+
+```{r}
+#| label: fig-s2s
+#| echo: false
+#| fig-cap: "Survey-to-survey imputation: a model linking characteristics to consumption in the donor survey is used to predict consumption in the target survey"
+#| fig-height: 3.6
+#| fig-width: 8
+library(ggplot2)
+dark <- "#1F4E79"; light <- "#9DC3E6"
+boxes <- data.frame(
+  xmin = c(0, 8, 0, 8), xmax = c(3.6, 11.6, 3.6, 11.6),
+  ymin = c(3.4, 3.4, 0.4, 0.4), ymax = c(5, 5, 2, 2),
+  label = c("Characteristics x", "Consumption y", "Characteristics x",
+            "Predicted consumption"),
+  status = c("Observed", "Observed", "Observed", "Imputed"))
+ggplot() +
+  geom_rect(data = boxes,
+            aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = status)) +
+  geom_text(data = boxes,
+            aes(x = (xmin + xmax) / 2, y = (ymin + ymax) / 2, label = label,
+                colour = status),
+            size = 4.8, fontface = "bold") +
+  # horizontal arrows linking x to consumption
+  annotate("segment", x = 3.8, xend = 7.8, y = 4.2, yend = 4.2, linewidth = 1.2,
+           colour = dark, arrow = arrow(length = unit(0.25, "cm"), type = "closed")) +
+  annotate("segment", x = 3.8, xend = 7.8, y = 1.2, yend = 1.2, linewidth = 1.2,
+           colour = dark, linetype = "dashed",
+           arrow = arrow(length = unit(0.25, "cm"), type = "closed")) +
+  annotate("text", x = 5.8, y = 4.65, size = 5, colour = dark,
+           label = "y = f(x) + error") +
+  annotate("text", x = 5.8, y = 1.65, size = 5, colour = dark,
+           label = "predict with estimated f") +
+  # transfer of the model
+  annotate("segment", x = 5.8, xend = 5.8, y = 3.7, yend = 2.4, linewidth = 1.2,
+           colour = "grey35", arrow = arrow(length = unit(0.25, "cm"), type = "closed")) +
+  annotate("label", x = 5.8, y = 3.05, size = 4.5, colour = "grey25",
+           fill = "white", linewidth = 0, label = "transfer f") +
+  annotate("text", x = 0, y = 5.6, hjust = 0, size = 5.2, fontface = "bold",
+           colour = dark, label = "Donor survey: estimate f") +
+  annotate("text", x = 0, y = 2.6, hjust = 0, size = 5.2, fontface = "bold",
+           colour = dark, label = "Target survey: apply f") +
+  scale_fill_manual(values = c(Observed = dark, Imputed = light)) +
+  scale_colour_manual(values = c(Observed = "white", Imputed = dark)) +
+  coord_cartesian(xlim = c(0, 11.8), ylim = c(0.2, 5.9)) +
+  theme_void(base_size = 14) +
+  theme(legend.position = "none")
+```
+
+**Applying it to refugees.** The naive application is straightforward. The donor survey is a national household survey that records consumption but does not identify refugees, so the model is in effect estimated on the host population. The target survey is a refugee survey, such as a forced displacement survey, that has no consumption module. The host model is applied to refugee households, and the imputed consumption is treated as refugee consumption. 
+
+The central assumption is then that refugees and hosts with the same observed characteristics consume the same, which several features of the refugee context can break:*Different relationship between characteristics and consumption.* Refugees may convert assets, housing and income into consumption differently from hosts, owing to legal restrictions on work, camp settings, different prices, etc.. Factors such as assistance, remittances and debt may not be captured by the predictors. *Lack of common support.* Refugees may have characteristics that are rare or absent among hosts, for example camp housing, particular dwelling materials, or large household sizes. Where the x-variables of refugee households fall outside the range observed in the donor survey, the model extrapolates and predictions are unreliable.*Limited harmonization.* The two surveys are usually designed separately. Only variables defined and recorded in the same way can be used as predictors, which lowers the explanatory power of the model and widens the error. 
+
+**Validation exercises.** [Placeholder: describe the validation exercises, drawing on countries where both refugee and host consumption are observed (e.g. Cameroon and Lebanon). Cover the design of the out-of-sample tests, the metrics used (e.g. error in the poverty headcount and in mean consumption), the minimum validation standards that estimates must meet, and the comparison with cross-country spatial imputation.]
+
+**Countries.** @tbl-s2s lists the countries where this approach underpins the estimates, with the donor survey (which records consumption) and the target survey (which supplies the refugee households). Only imputed estimates that meet the validation standards, and whose question framing and timing are sufficiently aligned between the two surveys, are used.Where these models are applied, they predict the total  consumption of refugees, not their aid-less consumption. Humanitarian assistance is then removed in a separate step, using the cross-country approach described in @sec-crosscountry.
+
+```{r}
+#| label: tbl-s2s
+#| echo: false
+#| tbl-cap: "Countries where survey-to-survey imputation is used"
+library(knitr)
+s2s <- data.frame(
+  Country = c("Pakistan", "Türkiye", "Iran"),
+  `Donor survey (consumption)` = c(
+    "Household Integrated Economic Survey (HIES), 2024/25",
+    "[TBD]", "[TBD]"),
+  `Target survey (refugees)` = c(
+    "Forced Displacement Survey (FDS), 2024",
+    "[TBD]", "[TBD]"),
+  `Model summary` = c(
+    "Host model with 24 harmonized predictors",
+    "[TBD]", "[TBD]"),
+  check.names = FALSE
+)
+kable(s2s)
+```
+
+
+## Cross-country spatial imputation {#sec-crosscountry}
 
 When refugee-specific data are unavailable, data on the non-refugee population are used as a proxy. The following adjustments are applied:
 

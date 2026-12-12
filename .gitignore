@@ -79,3 +79,6 @@ Thumbs.db
 
 /.quarto/
 **/*.quarto_ipynb
+
+# Context documents (not for version control)
+context/
