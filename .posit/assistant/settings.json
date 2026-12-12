@@ -15,10 +15,15 @@
       "which *": "allow",
       "quarto render *": "allow",
       "find *": "allow",
-      "git -C \"/c/Users/WB514665/OneDrive - WBG/50x35/deliverables/3b_methodological_handbook/monitoring-handbook\" status *": "allow"
+      "git -C \"/c/Users/WB514665/OneDrive - WBG/50x35/deliverables/3b_methodological_handbook/monitoring-handbook\" status *": "allow",
+      "echo *": "allow",
+      "wc *": "allow"
     },
     "executeCode": {
       "*": "allow"
+    },
+    "edit": {
+      "*.qmd": "allow"
     }
   }
 }

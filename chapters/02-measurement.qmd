@@ -65,7 +65,34 @@ Monetary self-reliance is one facet of self-reliance, not a complete picture. Ju
 
 ## Measuring consumption among refugees {#sec-consumption}
 
-Monetary poverty in developing countries is measured using household surveys, in which trained interviewers visit a sample of households representative of the national population, and ask detailed questions about their consumption and spending. The survey answers are summarized in an estimate of the value of the household's consumption over a given period. It is built from four elements: (1) food, including food the household produces itself, (2) non-food items and services such as clothing, transport, fuel and health care, (3) rent, and (4) the value of the services households get from durable goods such as appliances or vehicles over the year. [@mancini2022construction; @deaton2002guidelines]. The resulting figure is compared against a poverty line to decide whether a household is poor.
+Monetary poverty in developing countries is measured using household surveys, in which trained interviewers visit a sample of households representative of the national population, and ask detailed questions about their consumption and spending. The survey answers are summarized in an estimate of the value of the household's consumption over a given period. It is built from four elements: (1) food, including food the household produces itself, (2) non-food items and services such as clothing, transport, fuel and health care, (3) rent, and (4) the value of the services households get from durable goods such as appliances or vehicles over the year. [@mancini2022construction; @deaton2002guidelines]. @fig-aggregate illustrates what it contains. The resulting figure is compared against a poverty line to decide whether a household is poor.
+
+::: {#fig-aggregate}
+
+```{=html}
+<style>
+.agg-box { border: 3px solid #1F4E79; border-radius: 8px; padding: 0.8rem; margin: 1.5rem 0; background: #fff; }
+.agg-title { background: #1F4E79; color: #fff; text-align: center; font-weight: 700; padding: 0.5rem; border-radius: 4px; margin-bottom: 0.8rem; }
+.agg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; }
+.agg-card { background: #EAF2FA; border: 1px solid #9DC3E6; border-radius: 6px; padding: 0.7rem; font-size: 0.88rem; }
+.agg-card .agg-head { text-align: center; color: #1F4E79; font-weight: 700; margin-bottom: 0.4rem; }
+.agg-card ul { margin: 0; padding-left: 1.1rem; }
+.agg-note { text-align: center; font-size: 0.85rem; color: #3b3b3b; margin-top: 0.7rem; }
+</style>
+<div class="agg-box"><div class="agg-title">Household consumption aggregate (value over a given period, per person)</div>
+<div class="agg-grid">
+<div class="agg-card"><div class="agg-head"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14c-8-6-18 0-16 12 1 8 7 14 12 14 2 0 3-1 4-1s2 1 4 1c5 0 11-6 12-14 2-12-8-18-16-12z"/><path d="M24 14c0-5 3-8 7-9"/></svg><br>1. Food</div><ul><li>Purchased food and drinks</li><li>Meals eaten outside the home</li><li>Food produced by the household</li><li>Food received as gifts</li></ul></div>
+<div class="agg-card"><div class="agg-head"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8l-10 6 5 7 5-3v22h16V18l5 3 5-7-10-6c-1 4-4 6-8 6s-7-2-8-6z"/></svg><br>2. Non-food items and services</div><ul><li>Clothing and footwear</li><li>Transport and fuel</li><li>Health care and education</li><li>Household items, communication</li></ul></div>
+<div class="agg-card"><div class="agg-head"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24L24 8l18 16"/><path d="M11 20v22h26V20"/><path d="M20 42V30h8v12"/></svg><br>3. Housing</div><ul><li>Rent paid by tenants</li><li>Imputed rent for owners and households living rent-free</li><li>Utilities</li></ul></div>
+<div class="agg-card"><div class="agg-head"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="6" width="30" height="36" rx="3"/><circle cx="24" cy="27" r="8"/><path d="M14 12h4"/></svg><br>4. Durable goods</div><ul><li>Services from appliances, furniture and electronics</li><li>Services from vehicles</li><li>Estimated as a yearly use value, not the purchase price</li></ul></div>
+</div>
+<div class="agg-note">Own-produced goods and gifts are valued with assumptions. Savings, taxes and large one-off purchases are not consumption.</div>
+</div>
+```
+
+What a consumption aggregate contains (illustrative)
+
+:::
 
 Even in non-displacement settings, measuring consumption is demanding. Surveys must collect quantities and prices for hundreds of items. Answers also depend on the recall period, meaning how far back respondents are asked to remember: people can recall a purchase made yesterday more accurately than one made a month ago, but asking only about a very short period may miss occasional purchases, so the choice involves a trade-off. Much consumption does not pass through a market, such as food a household grows or gifts it receives, and has to be valued using assumptions. Durables and housing require estimating the value of the services they provide over time, rather than relying on a single purchase. Prices vary across regions and over time, so households' purchasing power cannot be compared without adjusting for them [@deaton2002guidelines; @mancini2022construction]. Despite these difficulties, consumption is widely used as a proxy for welfare. In standard consumer theory, households pick the bundle of goods they value most within their budget, so what they consume reveals how well off they are [@ravallion1998poverty; @deaton2002guidelines].
 
@@ -79,17 +106,24 @@ These challenges do not apply equally in all refugee settings, their weight depe
 
 In order to turn the estimate of refugees' consumption into a quantity that can be used for measuring monetary self-reliance, the part of consumption stemming from humanitarian assistance needs to be removed. Ideally all humanitarian assistance is removed, but not assistance from national authorities, churches or NGOs that is also open to nationals. There are two ways to remove a component. The first identifies which consumption items come from aid and leaves them out when building the aggregate, which avoids having to value aid but requires a questionnaire that identifies aid items. The second builds the value of aid separately, from an assistance module or administrative data, and subtracts it from the aggregate. The two can be combined depending on the type of assistance and the data available.
 
+::: {#fig-assistance}
+
 ```{=html}
+<div style="text-align:center; font-weight:700; color:#1F4E79; font-size:1.05rem; border-bottom:2px solid #9DC3E6; padding-bottom:0.4rem; margin-top:1.5em;">Five types of humanitarian assistance that may be embedded in refugees' consumption and must be removed</div>
 <div style="display:flex; justify-content:space-between; align-items:flex-start; text-align:center; margin:1.5em 0; width:100%;">
-  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28h48c0 14-10 24-24 24S8 42 8 28z"/><path d="M20 58h24"/><path d="M24 8c-3 4 3 7 0 12M32 8c-3 4 3 7 0 12M40 8c-3 4 3 7 0 12"/></svg><div><strong>Food</strong></div></div>
-  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 52V14M6 38h52v14M58 38v-8a6 6 0 0 0-6-6H26v14"/><circle cx="16" cy="30" r="5"/></svg><div><strong>Non-food</strong></div></div>
-  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32L32 9l26 23"/><path d="M13 27v27h38V27"/><path d="M26 54V38h12v16"/></svg><div><strong>Housing</strong></div></div>
-  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="18" width="54" height="28" rx="3"/><circle cx="32" cy="32" r="7"/><circle cx="14" cy="32" r="1.5"/><circle cx="50" cy="32" r="1.5"/></svg><div><strong>Cash, credit, vouchers</strong></div></div>
-  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="42"/><path d="M32 20v16M24 28h16"/><path d="M26 54V45h12v9"/></svg><div><strong>Services</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28h48c0 14-10 24-24 24S8 42 8 28z"/><path d="M20 58h24"/><path d="M24 8c-3 4 3 7 0 12M32 8c-3 4 3 7 0 12M40 8c-3 4 3 7 0 12"/></svg><div><strong style="color:#1F4E79;">Food</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34h30v14a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6z"/><path d="M4 34h34M15 30h12M6 40H2M36 40h4"/><rect x="46" y="30" width="12" height="24" rx="3"/><path d="M49 30v-6h6v6M52 24v-8h6"/></svg><div><strong style="color:#1F4E79;">Non-food</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32L32 9l26 23"/><path d="M13 27v27h38V27"/><path d="M26 54V38h12v16"/></svg><div><strong style="color:#1F4E79;">Housing</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="18" width="54" height="28" rx="3"/><circle cx="32" cy="32" r="7"/><circle cx="14" cy="32" r="1.5"/><circle cx="50" cy="32" r="1.5"/></svg><div><strong style="color:#1F4E79;">Cash, credit, vouchers</strong></div></div>
+  <div style="flex:1;"><svg viewBox="0 0 64 64" style="width:70%;max-width:110px;" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="42"/><path d="M32 20v16M24 28h16"/><path d="M26 54V45h12v9"/></svg><div><strong style="color:#1F4E79;">Services</strong></div></div>
 </div>
 ```
 
-Five types of assistance are particularly important to remove:
+Types of humanitarian assistance to remove from the consumption aggregate
+
+:::
+
+Five types of assistance are particularly important to remove (@fig-assistance):
 
 - **Food.** In-kind food aid is often the most consequential component. If aid items are identified in the consumption module, they can be excluded directly, though this is typically complicated if households sell or barter part of their rations. Alternatively, the value of aid can be taken from an assistance module or administrative data and subtracted. When neither is available, consumption from "gift/other" sources can be compared between refugees and hosts, and the excess among refugees treated as aid.
 - **Non-food.** Durable items such as blankets, mattresses, stoves and kitchen sets are mostly distributed at the start of displacement rather than regularly, and are often not relevant for refugees in protracted situations. Non-durable items such as soap, hygiene kits, fuel and clothing are treated like in-kind food.
