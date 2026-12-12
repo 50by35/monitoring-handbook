@@ -24,6 +24,9 @@
     },
     "edit": {
       "*.qmd": "allow"
+    },
+    "webfetch": {
+      "https://www.jointdatacenter.org/*": "allow"
     }
   }
 }

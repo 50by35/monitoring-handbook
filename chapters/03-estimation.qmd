@@ -6,9 +6,50 @@ This chapter introduces a tiered approach to data selection that prioritizes qua
 
 ## Refugee samples with consumption modules
 
-- Actual survey data collected directly from refugee populations
-- Types of surveys (household surveys, specialized refugee surveys, etc.)
-- List of countries where such surveys underpin the estimates
+The first tier uses survey data in which a representative sample of refugees themselves were interviewed and their consumption was recorded. Two types of surveys serve this purpose.
+
+**National household surveys that include refugees.** In these surveys, refugees are covered by the national sampling frame, or by a booster sample or dedicated domain added to it. Refugees are then interviewed with the same questionnaire as nationals. This brings the advantages of a common consumption aggregate and comparability with hosts, and it supports the inclusion of refugees in national statistics. The limitations are that refugees may not be identifiable in the data and that these surveys often capture humanitarian assistance less directly than surveys explicitly targeted refugees.
+
+**Forced displacement surveys.** These are surveys designed to represent refugees, sometimes alongside a comparison sample of the nearby host population. They are typically implemented by national statistical offices with support from the World Bank, UNHCR and the World Bank–UNHCR Joint Data Center on Forced Displacement (JDC). Sampling frames are usually built from UNHCR registration records (proGres) for camps, settlements and registered refugees, and from census enumeration areas or area-based listing for refugees living among the host population. Samples are commonly stratified by location type (camp or settlement versus out of camp) and drawn in two stages, with enumeration areas or sites selected first and households second. 
+
+In both cases, the consumption aggregate is built as described in [@sec-consumption], and humanitarian assistance is removed following [@sec-assistance]. Where the survey does not identify aid separately, the approaches described there for identifying it are applied. @tbl-surveys lists the countries where this approach underpins the estimates.
+
+```{r}
+#| label: tbl-surveys
+#| echo: false
+#| tbl-cap: "Surveys with refugee consumption data used for the estimates"
+library(knitr)
+surveys <- data.frame(
+  Country = c("Bangladesh", "Brazil", "Cameroon", "Chad", "Colombia",
+              "Democratic Republic of Congo", "Ecuador", "Ethiopia", "Iraq",
+              "Jordan", "Kenya", "Lebanon", "Peru", "Uganda"),
+  Year = c("2023", "2025", "2025", "2022", "2025", "2024", "2025", "2022",
+           "2026", "2025", "2022/23", "2022/23", "2024", "2023/24"),
+  Acronym = c("CBPS", "PNADC", "FDS", "ECOSIT5", "GEIH", "ECVM", "ENEMDU",
+              "SESRE", "IHSES", "VAF", "K-LSRH", "LHS", "ENAHO-PV", "UNHS"),
+  `Full name` = c(
+    "Cox's Bazar Panel Survey",
+    "Pesquisa Nacional por Amostra de Domicílios Contínua",
+    "Forced Displacement Survey",
+    "Enquête sur la Consommation des Ménages et le Secteur Informel au Tchad",
+    "Gran Encuesta Integrada de Hogares",
+    "Enquête sur les Conditions de Vie des Ménages",
+    "Encuesta Nacional de Empleo, Desempleo y Subempleo",
+    "Socioeconomic Survey of Refugees in Ethiopia",
+    "Iraq Household Socio-Economic Survey",
+    "Vulnerability Assessment Framework survey",
+    "Kenya Longitudinal Survey of Refugee Households",
+    "Lebanon Household Survey",
+    "Encuesta Nacional de Hogares, Venezuelan population sample",
+    "Uganda National Household Survey"),
+  Type = c("Refugee-specific", "National", "Refugee-specific", "National",
+           "National", "National", "National", "Refugee-specific", "National",
+           "Refugee-specific", "Refugee-specific", "Refugee-specific",
+           "Refugee-specific", "National"),
+  check.names = FALSE
+)
+kable(surveys)
+```
 
 ## Survey-to-survey imputation
 
