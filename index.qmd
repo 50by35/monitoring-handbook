@@ -1,3 +1,15 @@
-# Introduction {.unnumbered}
+---
+title: "Introduction"
+---
+
+<style>#title-block-header { display: none; }</style>
+
+::: {.hero}
+<p class="hero-kicker">METHODOLOGICAL HANDBOOK &middot; VERSION 2027-06</p>
+
+# Measuring and Monitoring Self-Reliance for the 50 by 35 Vision {.unnumbered .hero-title}
+
+[Read the summary](chapters/nontechnicalsummary.qmd){.btn .btn-light}
+:::
 
 {{< include chapters/landingpage.qmd >}}

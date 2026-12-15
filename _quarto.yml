@@ -7,6 +7,10 @@ book:
   date: "2027-06"
   date-format: "MMMM YYYY"
   search: false
+  favicon: assets/images/logo_UNHCR.jpg
+  page-footer:
+    left: "© 2027 JDC, UNHCR, World Bank"
+    right: "Version 2027-06"
   chapters:
     - index.qmd
     - chapters/nontechnicalsummary.qmd
@@ -29,6 +33,7 @@ format:
     toc-depth: 3
     number-sections: true
     code-fold: true
+    css: assets/styles.css
     include-after-body: assets/link-titles.html
     include-in-header:
       - text: |

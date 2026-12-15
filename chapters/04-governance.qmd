@@ -1,30 +1,21 @@
-# Governance and quality control {#sec-governance}
+# Quality assurance, review and reporting {#sec-governance}
 
-## Roles and responsibilities
+This chapter describes how self-reliance estimates are quality-assured and made available. It first sets out the [multistage review of methods and estimates](#sec-review), then the pipeline through which the underlying microdata are [harmonized and validated](#sec-pipeline). It then describes how [results are reported](#sec-reporting), including indicators, levels of aggregation and metadata, and closes with how [code, documentation, estimates and data are shared](#sec-transparency).
 
-- Overview of the roles of each institution
-- Country-level review involving relevant World Bank poverty economists, UNHCR country and regional teams, and national statistical offices
+## Review structure {#sec-review}
 
-| Entity | Role |
-|---|---|
-| World Bank | Lead role in self-reliance measurement and data management; data collection through nationally representative household surveys |
-| UNHCR | Reporting on the target; coordination with country offices; data collection from targeted refugee samples |
-| JDC | Technical advice on data collection and analytical work |
-| National Statistical Offices | Primary data collection |
-| Self-reliance measurement working group | Forum to brainstorm, discuss, and review |
+The self-reliance estimates undergo a multistage quality review involving technical experts, country teams and external partners. Most of the review is centered on the Self-reliance Measurement Working Group (SRM-WG), which is composed of technical staff from UNHCR, the World Bank and the JDC. The SRM-WG is the main forum to brainstorm, discuss and review methods and estimates. Most importantly, country-level estimates are reviewed with the relevant World Bank poverty economists and UNHCR country and regional teams. Often only one survey is available for a country, but where there is a choice, the group discusses the appropriate source, balancing the recency of the survey, the quality of the consumption aggregate and its harmonization, and the representativeness of the survey for the refugee population. The group also reviews the survey-to-survey and global imputation methods used to fill data gaps. In these cases, additional technical experts on the relevant topics are consulted. Separately, the methods and estimates undergo consultation with wider UNHCR regional teams and outside experts, including other UN agencies, academics and NGOs. Finally, methodological papers produced under the collaboration are reviewed by multiple subject-matter experts, including one each from the JDC, the World Bank and UNHCR. 
 
-## Transparency and quality control
+## Data pipeline {#sec-pipeline}
 
-- Process for survey data selection and creating new country-level estimates of self-reliance, including review and approval
-- Process for updating imputation methods
-- Process for reporting by data tier, with uncertainty communicated where meaningful
-- The GitHub repository where code is hosted, with guidance on how to navigate it
-- Protocols for external data access through the remote execution system, and for accessing aggregate figures through the online dashboard on the World Bank Poverty and Inequality Platform (PIP)
+The microdata underlying the estimates move through a documented pipeline, described in detail at https://50by35.github.io/pipeline/. The pipeline includes steps for data upload, harmonization and validation, and each step is accompanied by documentation and scripts that allow the analysis to be replicated. Raw survey data and documentation are uploaded and reviewed, then harmonized to a common schema, uploaded again together with the harmonization scripts, and reviewed a second time before release. Both review steps take place in PRIMUS, the World Bank's platform for reviewing data and derived indicators. 
 
-## Reporting
+## Reporting {#sec-reporting}
 
-- Reporting timeline: annual update cycle anchored to World Refugee Day (mid-June), reported through various channels including UNHCR's Refugee Data Portal [also in Chapter 1]
-- Primary indicator: refugees achieving self-reliance as a share of the total protracted refugee population in a country [definition in Chapter 1]
-- Disaggregation by country and region
-- Disaggregation within countries by demographic characteristics, such as gender and in/out of camp
-- Reporting on coverage and data gaps in measuring self-reliance [also in Chapter 1], to motivate future statistical inclusion efforts
+Estimates are updated annually, with release anchored to World Refugee Day in mid-June. Results are reported through several channels: UNHCR's Refugee Data Portal; an interactive dashboard built by the World Bank and embedded on a subpage of the Poverty and Inequality Platform (PIP); and the underlying data in the World Bank's Development Data Hub (DDH).
+
+The primary indicator is the share of refugees achieving self-reliance among the total protracted refugee population in a country (see @sec-target for the definition). It is complemented by self-reliance and poverty measured against national poverty lines and the extreme poverty line. Estimates are reported for countries and aggregated to regions (World Bank and UNHCR regions), income groups and the global level. Within countries, the data allow for comparisons between refugees and hosts, between refugees in and out of camps (at country level only), and between poverty and self-reliance. Each country-year estimate is accompanied by metadata, and regional and global aggregates carry metadata on coverage and method. Coverage tables flag countries where data are insufficient. Reporting on coverage and data gaps also serves to motivate future efforts toward the statistical inclusion of refugees.
+
+## Transparency and data access {#sec-transparency}
+
+Code is hosted in the 50by35 GitHub organization (https://github.com/50by35), with the pipeline documentation serving as a guide to its structure. The source, quality and method behind each estimate are documented in the background paper "Measuring Monetary Self-Reliance". All estimates entering the global aggregate are published in DDH, including those not shown by default in the dashboard, such as estimates based on global imputation. External users can access the underlying microdata through the remote execution system on PIP (Statistics Online, SOL), where agreements with data owners permit. New estimates and revisions are handled prospectively through annual update notes. 

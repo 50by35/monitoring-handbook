@@ -1,8 +1,16 @@
 # Estimating self-reliance {#sec-tiers}
 
-This chapter introduces a tiered approach to data selection that prioritizes quality and directness of measurement. The tiers are applied in sequence, with higher tiers representing more direct evidence.
+This chapter introduces a tiered approach to data selection that prioritizes quality and directness of measurement. The tiers are applied in sequence, with higher tiers representing more direct evidence. @fig-tiers summarizes what each tier produces and whether it requires nowcasting.
 
-[Visual showing the three tiers]
+:::: {#fig-tiers}
+
+```{=html}
+<svg viewBox="0 0 830 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three estimation tiers and how they lead to reporting-year estimates" style="width:100%;max-width:830px;font-family:Helvetica,Arial,sans-serif"><defs><marker id="arrC" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F4E79"/></marker><marker id="arrCg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E7D4F"/></marker><marker id="arrCd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#595959"/></marker></defs><a href="#sec-microdata"><rect x="20" y="60" width="330" height="100" rx="6" fill="#EAF2FA" stroke="#1F4E79" stroke-width="1.5"/><text x="185" y="88" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F4E79">Tier 1</text><text x="185" y="108" text-anchor="middle" font-size="14" fill="#1F4E79">Refugee consumption microdata</text></a><rect x="35" y="118" width="145" height="26" rx="6" fill="#1F4E79" stroke="#1F4E79" stroke-width="1.5"/><text x="107.5" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Poverty</text><rect x="195" y="118" width="145" height="26" rx="6" fill="#1F4E79" stroke="#1F4E79" stroke-width="1.5"/><text x="267.5" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Self-reliance</text><a href="#sec-s2s"><rect x="20" y="190" width="330" height="100" rx="6" fill="#EAF2FA" stroke="#1F4E79" stroke-width="1.5"/><text x="185" y="218" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F4E79">Tier 2</text><text x="185" y="238" text-anchor="middle" font-size="14" fill="#1F4E79">Survey-to-survey imputation</text></a><rect x="35" y="248" width="145" height="26" rx="6" fill="#1F4E79" stroke="#1F4E79" stroke-width="1.5"/><text x="107.5" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Poverty</text><rect x="195" y="248" width="145" height="26" rx="6" fill="white" stroke="#1F4E79" stroke-dasharray="6 4" stroke-width="1.5"/><text x="267.5" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F4E79">Self-reliance*</text><a href="#sec-crosscountry"><rect x="20" y="320" width="330" height="100" rx="6" fill="#EAF2FA" stroke="#1F4E79" stroke-width="1.5"/><text x="185" y="348" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F4E79">Tier 3</text><text x="185" y="368" text-anchor="middle" font-size="14" fill="#1F4E79">Cross-country spatial imputation</text></a><rect x="35" y="378" width="145" height="26" rx="6" fill="#1F4E79" stroke="#1F4E79" stroke-width="1.5"/><text x="107.5" y="395" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Poverty</text><rect x="195" y="378" width="145" height="26" rx="6" fill="#1F4E79" stroke="#1F4E79" stroke-width="1.5"/><text x="267.5" y="395" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Self-reliance</text><path d="M300 320 L300 292" fill="none" stroke="#595959" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrCd)"/><text x="20" y="447" font-size="11" font-style="italic" fill="#595959">* aid-less ratios borrowed from Tier 3</text><a href="#sec-nowcast"><rect x="430" y="60" width="150" height="230" rx="6" fill="#FBE5D6" stroke="#C55A11" stroke-width="1.5"/><text x="505.0" y="158.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#C55A11">Nowcast</text><text x="505.0" y="180.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#C55A11">to the</text><text x="505.0" y="202.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#C55A11">reporting year</text></a><rect x="660" y="60" width="150" height="230" rx="6" fill="#1F4E79" stroke="#1F4E79" stroke-width="1.5"/><text x="735.0" y="125.0" text-anchor="middle" font-size="14" font-weight="bold" fill="white">Estimates</text><text x="735.0" y="147.0" text-anchor="middle" font-size="14" font-weight="bold" fill="white">for the</text><text x="735.0" y="169.0" text-anchor="middle" font-size="14" font-weight="bold" fill="white">reporting year</text><text x="735.0" y="191.0" text-anchor="middle" font-size="14" font-weight="bold" fill="white"></text><text x="735.0" y="213.0" text-anchor="middle" font-size="14" font-weight="bold" fill="white">Poverty</text><text x="735.0" y="235.0" text-anchor="middle" font-size="14" font-weight="bold" fill="white">Self-reliance</text><path d="M350 110 L428 110" fill="none" stroke="#1F4E79" stroke-width="2" marker-end="url(#arrC)"/><path d="M350 240 L428 240" fill="none" stroke="#1F4E79" stroke-width="2" marker-end="url(#arrC)"/><path d="M580 175 L658 175" fill="none" stroke="#1F4E79" stroke-width="2" marker-end="url(#arrC)"/><path d="M350 370 L735 370 L735 292" fill="none" stroke="#2E7D4F" stroke-width="2" marker-end="url(#arrCg)"/><text x="540" y="360" text-anchor="middle" font-size="12" font-style="italic" fill="#2E7D4F">No nowcast: predicts any year directly</text><text x="505" y="312" text-anchor="middle" font-size="12" font-style="italic" fill="#C55A11">Tiers 1 and 2 only</text><text x="810" y="447" text-anchor="end" font-size="11" font-style="italic" fill="#595959">Click a tier or the nowcast box to jump to its section</text></svg>
+```
+
+The three tiers and how they lead to reporting-year estimates of poverty and self-reliance. Click a tier or the nowcast box to jump to its section.
+
+::::
 
 ```{=html}
 <style>
@@ -13,7 +21,7 @@ table tbody tr td { border-top: 1px solid #9DC3E6; }
 </style>
 ```
 
-## Refugee samples with consumption modules
+## Refugee samples with consumption modules {#sec-microdata}
 
 The first tier uses survey data in which a representative sample of refugees themselves were interviewed and their consumption was recorded. Two types of surveys serve this purpose.
 
@@ -60,7 +68,7 @@ surveys <- data.frame(
 kable(surveys)
 ```
 
-## Survey-to-survey imputation
+## Survey-to-survey imputation {#sec-s2s}
 
 In some countries that host large refugee populations, no survey with refugee consumption exists. Where a survey of refugees without a consumption module can be paired with a national survey that records consumption, survey-to-survey imputation is explored as a way to estimate refugee consumption, and hence self-reliance. This is done for a small number of countries, including the three largest refugee-hosting countries without microdata on refugee consumption: Türkiye, Iran and Pakistan.
 
@@ -145,13 +153,20 @@ kable(s2s)
 
 ## Cross-country spatial imputation {#sec-crosscountry}
 
-When refugee-specific data are unavailable, data on the non-refugee population are used as a proxy. The following adjustments are applied:
+Where neither refugee consumption data nor a valid survey-to-survey imputation is available, the distribution of host-population consumption is used as a proxy and adjusted using the average relationship between refugees and hosts observed in countries with primary data. The approach is deliberately simple. The number of countries with refugee consumption data is small, and the sample is too limited to estimate richer models.
 
-- **Relative consumption levels:** uses the observed relationship between refugee and non-refugee consumption in countries with primary data, reflecting that refugees tend to be poorer, while factoring in other information such as share in camps and economic inclusion policies
-- **Humanitarian assistance:** uses the relationship between consumption and self-reliance in countries with primary data, while factoring in other information such as share in camps and economic inclusion policies
-- In both cases, country-specific adjustments reflect particular country contexts
+**Step 1: Predicting refugee consumption.** In each country with data on both refugees and hosts, the ratio of refugee to host consumption is computed at each percentile of the distribution. These ratios are then averaged across countries, percentile by percentile. For example, if refugees at the 10th percentile consume on average 20% less than hosts at the 10th percentile, the 10th percentile of the host distribution in a country without refugee data is scaled down by 20% to proxy the 10th percentile of refugee consumption. Doing this across the distribution means the predicted refugee distribution has both a lower mean and a different degree of inequality than that of hosts. The host benchmark is national.
 
-## Nowcasting to a baseline year
+**Step 2: Predicting aid-less consumption.** Humanitarian assistance is removed with the same logic. In countries with data on both total and aid-less refugee consumption, the ratio of aid-less to total consumption is computed at each percentile and averaged across countries. For example, if aid-less consumption at the 30th percentile is on average 40% lower than total consumption, the predicted total consumption at the 30th percentile is scaled down accordingly. The result is the predicted aid-less consumption distribution, from which self-reliance is calculated.
 
-- Methodology for nowcasting older survey data to the current reference year, needed for the three tiers above
-- Assumptions and limitations
+**Cross-country heterogeneity.** Averaging across countries assumes that the ratios are similar everywhere, which is unlikely. The ratio of refugee to host consumption and the share of consumption that comes from assistance both depend on country context, such as the legal right to work, the share of refugees living in camps, the time since displacement and the origin of refugees. Where country-specific information is available, country exceptions are made. For example, in Latin America and the Caribbean refugees and migrants receive little humanitarian assistance, so the aid-less adjustment in Step 2 is not applied and aid-less consumption is set equal to total consumption.
+
+**Future refinements.** As more countries with primary data become available, we will explore how the ratios vary with the degree of refugee inclusion (for example, the share of refugees in camps and their legal ability to work), GDP per capita and other country characteristics, and whether conditioning on these improves the predictions.
+
+## Nowcasting to a baseline year {#sec-nowcast}
+
+Nowcasting is needed under all the first two tiers because the estimates must refer to a common reporting year, while the underlying data refer to different years. Consumption microdata are collected at intervals of several years, and the surveys in @tbl-surveys date from 2022 to 2026. The donor and target surveys used for survey-to-survey imputation are likewise collected in different years and are rarely recent. Every survey and S2S estimate is therefore brought forward to the baseline year, so that self-reliance is comparable across countries and over time.
+
+The nowcast is designed to be consistent with the spatial gap-filling in @sec-crosscountry. The observed refugee-to-host and aid-less-to-total ratios for countries with microdata or S2S estimates are held fixed, and the host consumption distribution is updated to the baseline year. The refugee distribution and the aid-less distribution hence move with it.
+
+Detecting what drives changes in refugee poverty across countries is even harder than estimating the average ratios, as it requires many countries observed repeatedly over time, and these data do not yet exist. The intention is to eventually include the relevant covariates, such as refugee inclusion, the share of refugees in camps and GDP per capita. Refugee consumption and aid-less consumption would then respond when these covariates change, rather than moving only with host consumption. Until then, the nowcasts should be interpreted as an extrapolation of the most recent observed relationships, and their uncertainty grows with the distance to the survey year.

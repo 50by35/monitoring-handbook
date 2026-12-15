@@ -1,0 +1,13 @@
+.hero {
+  background: linear-gradient(135deg, #0b2a4a 0%, #0072bc 100%);
+  color: #fff;
+  padding: 3.5rem 2.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+.hero h1.hero-title { color: #fff; border: none; font-size: 2.2rem; margin: .3rem 0 .6rem; }
+.hero .hero-kicker { letter-spacing: .15em; font-size: .8rem; opacity: .8; margin: 0; }
+.hero .hero-sub { font-size: 1.15rem; opacity: .9; margin-bottom: 1.5rem; }
+.hero a.btn { margin-right: .5rem; }
+
+.hero .hero-title { margin-bottom: 1.5rem; }
