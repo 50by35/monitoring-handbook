@@ -1,13 +1,32 @@
 .hero {
   background: linear-gradient(135deg, #0b2a4a 0%, #0072bc 100%);
   color: #fff;
-  padding: 3.5rem 2.5rem;
+  padding: 1.25rem 2.5rem;
   border-radius: 8px;
   margin-bottom: 2rem;
 }
-.hero h1.hero-title { color: #fff; border: none; font-size: 2.2rem; margin: .3rem 0 .6rem; }
+.hero .hero-title { color: #fff; border: none; font-size: 2.2rem; margin: 0 0 .4rem; }
 .hero .hero-kicker { letter-spacing: .15em; font-size: .8rem; opacity: .8; margin: 0; }
 .hero .hero-sub { font-size: 1.15rem; opacity: .9; margin-bottom: 1.5rem; }
 .hero a.btn { margin-right: .5rem; }
 
-.hero .hero-title { margin-bottom: 1.5rem; }
+.hero .hero-title { margin-bottom: .6rem; }
+
+/* Hide only the page-name heading used for navigation on the landing page */
+section.intro-heading > h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.hero .hero-version { letter-spacing: .15em; font-size: .8rem; opacity: .8; margin: 0; }
+
+/* Tables 3.1 and 3.2: alternate white and light blue rows instead of grey */
+#tbl-surveys .table-striped > tbody > tr:nth-of-type(odd) > *,
+#tbl-s2s .table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-accent-bg: #EAF2FA;
+  background-color: #EAF2FA;
+  box-shadow: none;
+}
+#tbl-surveys .table-striped > tbody > tr:nth-of-type(even) > *,
+#tbl-s2s .table-striped > tbody > tr:nth-of-type(even) > * {
+  --bs-table-accent-bg: #fff;
+  background-color: #fff;
+  box-shadow: none;
+}

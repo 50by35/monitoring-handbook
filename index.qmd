@@ -1,15 +1,13 @@
----
-title: "Introduction"
----
+# Introduction {.unnumbered .intro-heading}
 
 <style>#title-block-header { display: none; }</style>
 
 ::: {.hero}
-<p class="hero-kicker">METHODOLOGICAL HANDBOOK &middot; VERSION 2027-06</p>
+<p class="hero-kicker">METHODOLOGICAL HANDBOOK</p>
 
-# Measuring and Monitoring Self-Reliance for the 50 by 35 Vision {.unnumbered .hero-title}
+## Measuring and Monitoring Self-Reliance for the 50 by 35 Vision {.unnumbered .hero-title}
 
-[Read the summary](chapters/nontechnicalsummary.qmd){.btn .btn-light}
+<p class="hero-version">VERSION 2027-06</p>
 :::
 
 {{< include chapters/landingpage.qmd >}}
