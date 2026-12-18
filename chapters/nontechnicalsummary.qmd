@@ -1,12 +1,19 @@
 # Summary {.unnumbered}
 
-This section provides a brief, accessible summary of each of the four chapters that make up this handbook.
+This section briefly summarizes the content of the four chapters.
 
-::: {.callout-note}
-More details on each chapter will follow. It may not make sense to propose edits to this overview at this stage. Changes to the content of chapters, or additions or removals of chapters, will be reflected here accordingly.
-:::
+## [The 50 by 35 vision](#sec-vision) {.unnumbered}
 
-- **The 50 by 35 vision** (@sec-vision): Purpose, definition, and target population.
-- **Measuring self-reliance** (@sec-measuring): Consumption minus humanitarian assistance above the national poverty line.
-- **Tiered estimation framework** (@sec-tiers): Hierarchy of methodological approaches, including refugee samples with consumption modules, survey-to-survey imputation, and adjustments to consumption aggregates for non-refugee samples.
-- **Governance and quality control** (@sec-governance): Roles and responsibilities, reporting, quality control, data access, and transparency.
+UNHCR's [50 by 35 vision](#sec-purpose) calls for the halving of number of aid-dependent refugees in long-lasting displacement situations in low- and middle-income countries by 2035. This requires that refugees have either found a lasting solution or become self-reliant. The vision has a clear [defined scope](#sec-target) including which countries, groups of people, and situations count toward the target. Progress on the self-reliance part is tracked through a [collaboration](#sec-collaboration) between the World Bank, UNHCR and the Joint Data Center on Forced Displacement, with each partner contributing its own expertise.
+
+## [Measuring self-reliance](#sec-measuring) {.unnumbered}
+
+A refugee household is considered [self-reliant](#sec-defining) if it meets its basic needs from its own resources, without humanitarian aid, by the same standard applied to citizens of the host country. Putting this into practice takes three steps. First, [what households consume](#sec-consumption) is measured, including food, housing and other goods and services. This can be particularly challenging to measure in refugee contexts. Second, the [value of the aid households receive](#sec-assistance), such as food rations, cash or free housing, is subtracted, while assistance that is also available to nationals is kept in. Third, the result is compared with the [national poverty line](#sec-povlines), so that refugees and hosts are judged against the same yardstick.
+
+## [Tiered estimation framework](#sec-tiers) {.unnumbered}
+
+Three tiers of evidence are used to estimate the self-reliance of refugees, from most to least direct. Where possible, [surveys capturing the consumption of refugees](#sec-microdata) are used and their aid is removed from the consumption value. Where consumption is recorded only for the national population excluding refugees, [statistical models linking a national survey with a refugee survey](#sec-s2s) are used to estimate refugees' consumption. Where neither is available, [patterns observed in countries with data](#sec-crosscountry) are used to predict refugees' total and aid-less consumption from the national consumption distribution. Because surveys are carried out in different years, all estimates are then [nowcast to a common year](#sec-nowcast), so that countries can be compared and trends followed over time.
+
+## [Governance and quality control](#sec-governance) {.unnumbered}
+
+Estimates pass through a [multistage review](#sec-review) centered on the Self-Reliance Measurement Working Group (SRM-WG), made up of technical staff from the three partner institution and involving country teams. Outside experts such as other UN agencies, academics and NGOs are also consulted. The underlying survey data move through a [documented pipeline](#sec-pipeline) in which they are harmonized, checked and reviewed twice before release. Results are [published each year](#sec-reporting) around World Refugee Day, through UNHCR's Refugee Data Portal and the World Bank's Poverty and Inequality Platform, along with documentation on the data coverage and underlying methods. The [code, documentation and data](#sec-transparency) are shared publicly, to the extent that agreements with data owners allow.
