@@ -99,10 +99,6 @@ The target is derived from a global baseline of refugees and others in need of i
 </div></div>
 ```
 
-::: {.content-hidden when-format="html"}
-![Scope of the target: country focus, population types, situations, time horizon](../assets/figures/scope.png)
-:::
-
 Scope of the 50 by 35 target: country focus, population types, situations and time horizon
 
 :::
