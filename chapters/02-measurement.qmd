@@ -1,12 +1,12 @@
 # Measurement {#sec-measuring}
 
-This chapter explains how self-reliance is defined and measured. The first section [defines the measure](#sec-defining) and discusses its advantages and disadvantages. Measuring it requires three components which are explained in the subsequent sections: (i) a [consumption aggregate for refugees](#sec-consumption), (ii) the [removal of the humanitarian assistance](#sec-assistance) they receive from that aggregate, and (iii) a [national poverty line](#sec-povlines) to compare against.
+This chapter explains how self-reliance is defined and measured. The first section [defines the measure](#sec-defining) and discusses its advantages and disadvantages. Measuring it requires three components, which are explained in the subsequent sections: (i) a [consumption aggregate for refugees](#sec-consumption), (ii) the [removal of the humanitarian assistance](#sec-assistance) they receive from that aggregate, and (iii) a [national poverty line](#sec-povlines) to compare against.
 
 ## Defining monetary self-reliance {#sec-defining}
 
-A refugee household is considered self-reliant if its consumption without humanitarian assistance is at or above the [national poverty line](#sec-povlines). Such a household is not dependent on aid to escape poverty. The measure thus asks a simple question: could the household meet basic needs from its own resources alone, by the same standard used for nationals? This is a *monetary* measure of self-reliance, but for simplicity referred to as self-reliance. The 50 by 35 target built on it is defined in @sec-target.
+A refugee household is considered self-reliant if its consumption without humanitarian assistance is at or above the [national poverty line](#sec-povlines). Such a household is not dependent on aid to escape poverty. The measure thus asks a simple question: could the household meet basic needs from its own resources alone, by the same standard used for nationals? This is a *monetary* measure of self-reliance, but it is referred to simply as self-reliance.
 
-@fig-three-households shows how this works for three hypothetical households. Each bar is split into what the household consumes from its own resources (dark) and what it consumes thanks to humanitarian assistance (light). The dashed line is the national poverty line.
+@fig-three-households shows how this works for three hypothetical households. Each bar is split into what the household consumes from its own resources (dark) and what it consumes due to humanitarian assistance (light). The dashed line is the national poverty line.
 
 ```{r}
 #| label: fig-three-households
@@ -18,16 +18,7 @@ A refugee household is considered self-reliant if its consumption without humani
 library(ggplot2)
 
 hh <- data.frame(
-  household = rep(c(
-    "Household A
-Poor, even
-with aid",
-    "Household B
-Not poor,
-aid-dependent",
-    "Household C
-Self-reliant"
-  ), each = 2),
+  household = rep(c("Household A", "Household B", "Household C"), each = 2),
   source = rep(c("Aid-less consumption (own resources)",
                  "Consumption from humanitarian assistance"), times = 3),
   value = c(40, 35, 70, 60, 130, 20)
@@ -40,15 +31,25 @@ poverty_line <- 100
 ggplot(hh, aes(household, value, fill = source)) +
   geom_col(width = 0.6, colour = "white") +
   geom_hline(yintercept = poverty_line, linetype = "dashed", linewidth = 0.8) +
-  annotate("label", x = 0.5, y = poverty_line + 8, hjust = 0, label.size = 0,
+  annotate("text", x = 0.5, y = poverty_line + 8, hjust = 0, size = 4,
            label = "National poverty line") +
+  # household name (bold) and its description, placed below the bars
+  annotate("text", x = 1:3, y = -10, fontface = "bold", size = 4.4,
+           label = c("Household A", "Household B", "Household C")) +
+  annotate("text", x = 1:3, y = -18, vjust = 1, size = 3.8, lineheight = 0.95,
+           colour = "grey25",
+           label = c("Poor, even
+with aid", "Not poor,
+aid-dependent",
+                     "Self-reliant")) +
+  expand_limits(y = -36) +
   scale_fill_manual(values = c(
     "Aid-less consumption (own resources)" = "#1F4E79",
     "Consumption from humanitarian assistance" = "#9DC3E6")) +
   labs(x = NULL, y = "Consumption per person (illustrative)", fill = NULL) +
   theme_minimal(base_size = 13) +
   theme(legend.position = "top", legend.direction = "vertical",
-        axis.text.y = element_blank(),
+        axis.text = element_blank(),
         panel.grid = element_blank())
 ```
 
@@ -57,7 +58,7 @@ ggplot(hh, aes(household, value, fill = source)) +
 - **Household C** is not poor and would remain so without aid. It is considered self-reliant as it is not dependent on aid to escape poverty.
 
 
-**Advantages.** There are several reasons to focus on monetary self-reliance [@hoogeveen2024using]. First, it measures an outcome rather than its drivers. Legal status or access to land all matter, but monetary self-reliance asks whether, taken together, they give households enough of their own resources to meet basic needs. Second, it avoids the arbitrary choices that multidimensional indices require about which dimensions to include and how to weight them. 
+**Advantages.** There are several reasons to focus on monetary self-reliance [@hoogeveen2024using]. First, it measures an outcome rather than its drivers. Legal status and access to land both matter, but monetary self-reliance asks whether, taken together, they give households enough of their own resources to meet basic needs. Second, it avoids the arbitrary choices that multidimensional indices require about which dimensions to include and how to weight them. 
 Third, it is anchored in how welfare is already measured for the host population. It uses the same type of [consumption data](#sec-consumption) and [national poverty lines](#sec-povlines) [@ravallion1998poverty; @deaton2002guidelines], so refugees are held to the same standard as nationals and results can be compared with hosts. Fourth, it can be estimated from standard household surveys, which supports the inclusion of refugees in national statistics and allows comparison across countries and over time. Finally, the gap between aid-less consumption and the poverty line shows how much more own resources households need, which helps plan the shift from humanitarian to development approaches.
 
 **Shortcomings.** Monetary self-reliance is one facet of self-reliance, not a complete picture. Just as monetary poverty is not a full measure of welfare [@ravallion1998poverty], it does not capture legal status, the right to work and move freely, access to public services on the same terms as nationals, safety, or psychological well-being. Consumption is a proxy for welfare that is harder to interpret where refugees cannot freely choose what they consume. The measure also depends on how well aid can be identified in the data, which often requires strong assumptions (see [how assistance is removed](#sec-assistance)). Households also differ in needs, and consumption is measured at the household level, so differences within households are hidden. Finally, the measure is an accounting counterfactual -- it does not show how households would behave if assistance were removed, as removal of assistance may change consumption patterns, through employment decisions, loans, or other coping strategies.
@@ -65,7 +66,7 @@ Third, it is anchored in how welfare is already measured for the host population
 
 ## Measuring consumption among refugees {#sec-consumption}
 
-**Building consumption aggregates.** Monetary poverty in developing countries is measured using household surveys, in which trained interviewers visit a sample of households representative of the national population, and ask detailed questions about their consumption and spending. The survey answers are summarized in an estimate of the value of the household's consumption over a given period. It is built from four elements: (1) food, including food the household produces itself, (2) non-food items and services such as clothing, transport, fuel and health care, (3) rent, and (4) the value of the services households get from durable goods such as appliances or vehicles over the year [@mancini2022construction; @deaton2002guidelines]. @fig-aggregate illustrates what it contains. The resulting estimate of a country's consumption is compared against a poverty line to decide whether a household is poor.
+**Building consumption aggregates.** Monetary poverty in developing countries is measured using household surveys, in which trained interviewers visit a sample of households representative of the national population, and ask detailed questions about their consumption and spending. The survey answers are summarized in an estimate of the value of the household's consumption over a given period. It is built from four elements: (1) food, including food the household produces itself, (2) non-food items and services such as clothing, transport, fuel and health care, (3) housing, and (4) the value of the services households get from durable goods such as appliances or vehicles over the year [@mancini2022construction; @deaton2002guidelines]. @fig-aggregate illustrates what it contains. The resulting estimate of a country's consumption is compared against a poverty line to decide whether a household is poor.
 
 ::: {#fig-aggregate}
 
@@ -89,17 +90,21 @@ Third, it is anchored in how welfare is already measured for the host population
 </div>
 ```
 
+::: {.content-hidden when-format="html"}
+![Household consumption aggregate: food, non-food, housing, durable goods](../assets/figures/aggregate.png)
+:::
+
 What a consumption aggregate contains (illustrative)
 
 :::
 
 **General challenges with measuring consumption.** Even in non-displacement settings, measuring consumption is demanding. Surveys must collect quantities and prices for hundreds of items. Answers also depend on the recall period, meaning how far back respondents are asked to remember: people can recall a purchase made yesterday more accurately than one made a month ago, but asking only about a very short period may miss occasional purchases, so the choice involves a trade-off. Some consumption does not pass through a market, such as food a household grows or gifts it receives, and has to be valued using assumptions. Durables and housing require estimating the value of the services they provide over time, rather than relying on a single purchase. Prices vary across regions and over time, so households' purchasing power cannot be compared without adjusting for them [@deaton2002guidelines; @mancini2022construction]. Despite these difficulties, consumption is widely used as a proxy for welfare. In standard consumer theory, households pick the bundle of goods they value most within their budget, so what they consume reveals how well off they are [@ravallion1998poverty; @deaton2002guidelines].
 
-**Additional challenges in refugee contexts.** Measuring consumption among refugees raises additional challenges. In particular, some of what refugees consume is often assigned rather than chosen. Refugees, particularly those in camps, often receive food, household items and shelter in kind, cannot always trade them, and may have little say over where they live. Measured consumption then reflects institutional allocation as much as household preferences, and it becomes less clear that households' consumption is reflective of their welfare. The fact that consumption leaves out many important dimensions of well-being is compounded in refugee contexts, where the absence of freedoms, agency, and safety may be the largest constraints to their welfare.
+**Additional challenges in refugee contexts.** Measuring consumption among refugees raises additional challenges. In particular, some of what refugees consume is often assigned rather than chosen. Refugees, particularly those in camps, often receive food, household items and shelter in kind, cannot always trade them, and may have little say over where they live. Measured consumption then reflects institutional allocation as much as household preferences, and it becomes less clear that households' consumption is reflective of their welfare. The fact that consumption leaves out many important dimensions of well-being is compounded in refugee contexts, where the absence of freedoms, agency, and safety may be the largest constraints to their well-being.
 
-**Valuing what refugees consume.** Valuing assigned consumption is difficult. If it is counted at market value, consumption may overstate welfare whenever households would have chosen a different bundle, or value the goods less than their market price. Yet market prices are often poor guides. Goods and services provided by humanitarian agencies may be of different quality than local equivalents, may not be sold locally at all, or may be sold in markets that are thin or absent in and around camps, so there is no obvious price to apply. Housing raises the same problem. For households that rent, housing consumption is the rent they pay. For households that own their home or live in it for free, one instead estimates an imputed rental value reflecting what the household would have to pay to rent a similar dwelling. It is often challenging to find similar dwellings to those refugees experience in camps. Public services such as health care and education are hard to price and are rarely recorded in standard questionnaires. Households may also sell or exchange part of what they receive, which surveys seldom capture [@mancini2022construction].
+**Valuing what refugees consume.** Valuing assigned consumption is difficult. If it is counted at market value, consumption may overstate welfare whenever households would have chosen a different bundle, or value the goods less than their market price. Separately, goods and services provided by humanitarian agencies may be of different quality than local equivalents, may not be sold locally at all, or may be sold in markets that are thin or absent in and around camps, so there is no obvious price to apply. Housing raises the same problem. For households that rent, housing consumption is the rent they pay. For households that own their home or live in it for free, one instead estimates an imputed rental value reflecting what the household would have to pay to rent a similar dwelling. It is often challenging to find similar dwellings to those refugees experience in camps. Public services such as health care and education are hard to price and are rarely recorded in standard questionnaires. Households may also sell or exchange part of what they receive, which surveys seldom capture [@mancini2022construction].
 
-**Challenges vary by context.** These challenges do not apply equally in all refugee settings; their weight depends on the context. In the early phase of displacement, when markets are disrupted and households depend largely on standardized assistance, assignment and valuation problems are most acute and consumption says little about welfare. In protracted situations, markets develop, assistance often shifts toward cash and vouchers, and refugees obtain a growing share of their consumption through their own activities, so the problems diminish in severity [@jacobsen2005economic; @betts2019refugee]. For refugees living outside camps who rely on markets and earnings, they are smallest. 
+**Challenges vary by context.** These challenges do not apply equally in all refugee settings. Their weight depends on the context. In the early phase of displacement, when markets are disrupted and households depend largely on standardized assistance, assignment and valuation problems are most acute and consumption says little about welfare. In protracted situations, markets develop, assistance often shifts toward cash and vouchers, and refugees obtain a growing share of their consumption through their own activities, so the problems diminish in severity [@jacobsen2005economic; @betts2019refugee]. For refugees living outside camps who rely on markets and earnings, these problems are smallest. 
 
 ## Measuring humanitarian assistance {#sec-assistance}
 
@@ -118,6 +123,10 @@ In order to turn the estimate of refugees' consumption into a quantity that can 
 </div>
 ```
 
+::: {.content-hidden when-format="html"}
+![Five types of humanitarian assistance to remove](../assets/figures/assistance.png)
+:::
+
 Types of humanitarian assistance to remove from the consumption aggregate
 
 :::
@@ -130,7 +139,7 @@ Five types of assistance are particularly important to remove (@fig-assistance):
 - **Cash, credit and vouchers.** Cash is subtracted using an assistance module, an income module or administrative data. Because part of a transfer may go to debt repayment, investment or savings, subtracting its full value can overstate the assistance embedded in consumption, so only the share consumed should be removed where this is known. Credit or vouchers redeemable at camp stores can be treated like cash.
 - **Services.** Free education, health care, water or energy are rarely valued in the consumption aggregate, in which case there is nothing to remove. Where an imputed value is included, only the benefit beyond what nationals receive should be removed. 
 
-**Items not to remove.** Some items do not count as humanitarian assistance and should thus not be removed. *Assistance open to nationals as well as refugees*, such as social safety nets stays in, because nationals are measured against the same standard and removing it would penalize refugee inclusion in national systems. *Livelihood and productive assistance*, such as grants, seeds, tools, livestock and training, also stays in, since inputs and assets are not part of consumption and the resulting income reflects the household's own work. *Labor income from incentive work* for agencies and NGOs stays in, as it is pay for work done, though it may be vulnerable to funding cuts and can be reported as a supplementary indicator. *Remittances and other private transfers* also stay in, as they are not delivered by the aid system and nationals receive them as well.
+**Items not to remove.** Some items do not count as humanitarian assistance and should thus not be removed. *Assistance open to nationals as well as refugees*, such as social safety nets, stays in, because nationals are measured against the same standard and removing it would penalize refugee inclusion in national systems. *Livelihood and productive assistance*, such as grants, seeds, tools, livestock and training, also stays in, since inputs and assets are not part of consumption and the resulting income reflects the household's own work. *Labor income from incentive work* for agencies and NGOs stays in, as it is pay for work done, though it may be vulnerable to funding cuts and can be reported as a supplementary indicator. *Remittances and other private transfers* also stay in, as they are not delivered by the aid system and nationals receive them as well.
 
 ## National poverty lines {#sec-povlines}
 
@@ -178,4 +187,4 @@ ggplot(d, aes(x, y)) +
 
 **Three possible adaptations.** Where the national line cannot be applied directly, it is adapted in one of three ways, in order of preference. The first uses host communities as a bridge: the line is set at the consumption level in the refugee survey at which hosts have the same poverty rate as comparable households in the national survey. The second re-estimates the line from the refugee survey using the national method, preferably with hosts as the reference group. The third uses the World Bank's societal poverty line, which approximates the line a country would typically set given its level of development: $1.30 plus half of median consumption (2021 PPP), with a floor of $3.00 per day, which is the international extreme poverty line [@foster2025global; @jolliffe2016estimating]. It is used whenever national lines are missing or not applicable under the first two methods.
 
-**Lines change over time.** National poverty lines are frequently adjusted over time as countries get richer, since what is considered a minimum standard of living rises with average living standards [@ravallion2012poverty; @jolliffe2016estimating]. This has an implication for monitoring. If a country's line rises faster than refugees' consumption, refugees' consumption without assistance may increase while they get no closer to the target. For this reason, self-reliance estimates are also provided against a fixed line, namely the international poverty lines of $3.00, $4.20, and $8.30 per day [@foster2025global], which reflect the typical national poverty lines in low, lower-middle, and upper-middle income countries. Both sets of estimates are reported as described in @sec-reporting. How refugee consumption is estimated where no survey data exist is covered in @sec-tiers.
+**Lines change over time.** National poverty lines are frequently adjusted over time as countries get richer, since what is considered a minimum standard of living rises with average living standards [@ravallion2012poverty; @jolliffe2016estimating]. This has an implication for monitoring. If a country's line rises faster than refugees' consumption, refugees' consumption without assistance may increase while they get no closer to the target. For this reason, self-reliance estimates are also provided against a fixed line, namely the international poverty lines of $3.00, $4.20, and $8.30 per day [@foster2025global], which reflect the typical national poverty lines in low-, lower-middle-, and upper-middle-income countries.

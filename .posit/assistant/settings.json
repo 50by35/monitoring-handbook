@@ -18,7 +18,8 @@
       "git -C \"/c/Users/WB514665/OneDrive - WBG/50x35/deliverables/3b_methodological_handbook/monitoring-handbook\" status *": "allow",
       "echo *": "allow",
       "wc *": "allow",
-      "xargs *": "allow"
+      "xargs *": "allow",
+      "ls *": "allow"
     },
     "executeCode": {
       "*": "allow"
